@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "samsungs8"
+version = "0.1.0"
+description = "Client Python orienté objet en français pour piloter un Samsung Galaxy S8 via son serveur REST Android."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.28.0",
+]
+
+[project.optional-dependencies]
+video = [
+    "opencv-python>=4.8.0",
+    "numpy>=1.24.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["samsungs8*"]
